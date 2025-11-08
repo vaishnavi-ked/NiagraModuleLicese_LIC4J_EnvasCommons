@@ -1,0 +1,4 @@
+<types>
+    <type class="com.ked.licenseLIC.BFirstComponent" name="FirstComponent" />
+    <type class="com.ked.licenseLIC.BModifiedFirstClass" name="ModifiedFirstClass" />
+</types>

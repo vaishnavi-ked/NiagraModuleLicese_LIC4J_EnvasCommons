@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bajadoc version="2.0" createdBy="niagara-baja-doclet-1.0.9" createdAt="07-Nov-2025" createdOn="LAPTOP-27QBT9P6">
+<class module="licenseLIC" runtimeProfile="rt" qualifiedName="com.ked.licenseLIC.CustomHostIdLicense" name="CustomHostIdLicense" packageName="com.ked.licenseLIC" public="true">
+<description/>
+<extends>
+<type class="com.neopsis.license.HostIdLicense"/>
+</extends>
+<!-- com.ked.licenseLIC.CustomHostIdLicense() -->
+<constructor name="CustomHostIdLicense" public="true">
+<description/>
+</constructor>
+
+<!-- com.ked.licenseLIC.CustomHostIdLicense.getExpirationDate() -->
+<method name="getExpirationDate"  public="true">
+<description/>
+<return>
+<type class="java.util.Date"/>
+</return>
+</method>
+
+<!-- com.ked.licenseLIC.CustomHostIdLicense.setExpirationDate(java.util.Date) -->
+<method name="setExpirationDate"  public="true">
+<description/>
+<parameter name="expirationDate">
+<type class="java.util.Date"/>
+</parameter>
+<return>
+<type class="void"/>
+</return>
+</method>
+
+<!-- com.ked.licenseLIC.CustomHostIdLicense.isExpired() -->
+<method name="isExpired"  public="true">
+<description/>
+<return>
+<type class="boolean"/>
+</return>
+</method>
+
+</class>
+</bajadoc>

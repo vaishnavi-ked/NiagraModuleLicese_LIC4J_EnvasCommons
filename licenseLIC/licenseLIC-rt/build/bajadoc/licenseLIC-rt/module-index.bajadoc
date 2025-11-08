@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bajadoc version="2.0" createdBy="niagara-baja-doclet-1.0.9" createdAt="07-Nov-2025" createdOn="LAPTOP-27QBT9P6">
+<module name="licenseLIC" runtimeProfile="rt" bajaVersion="0" vendor="ked" vendorVersion="1.0">
+<description>checking license file with lic4j library</description>
+<package name="com.ked.licenseLIC"/>
+<class packageName="com.ked.licenseLIC" name="BFirstComponent"></class>
+<class packageName="com.ked.licenseLIC" name="BModifiedFirstClass"></class>
+<class packageName="com.ked.licenseLIC" name="CreateLicenseFile"></class>
+<class packageName="com.ked.licenseLIC" name="CustomHostIdLicense"></class>
+<class packageName="com.ked.licenseLIC" name="LicenseCreator"></class>
+<class packageName="com.ked.licenseLIC" name="MyLicenseManager"></class>
+</module>
+</bajadoc>

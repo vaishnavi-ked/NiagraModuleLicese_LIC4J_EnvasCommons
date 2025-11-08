@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bajadoc version="2.0" createdBy="niagara-baja-doclet-1.0.9" createdAt="07-Nov-2025" createdOn="LAPTOP-27QBT9P6">
+<class module="licenseLIC" runtimeProfile="rt" qualifiedName="com.ked.licenseLIC.LicenseCreator" name="LicenseCreator" packageName="com.ked.licenseLIC" public="true">
+<description/>
+<extends>
+<type class="java.lang.Object"/>
+</extends>
+<!-- com.ked.licenseLIC.LicenseCreator() -->
+<constructor name="LicenseCreator" public="true">
+<description/>
+</constructor>
+
+<!-- com.ked.licenseLIC.LicenseCreator.main(java.lang.String[]) -->
+<method name="main"  public="true" static="true">
+<description/>
+<parameter name="args">
+<type class="java.lang.String" dimension="1"/>
+</parameter>
+<return>
+<type class="void"/>
+</return>
+<throws>
+<type class="java.lang.Exception"/>
+</throws>
+</method>
+
+</class>
+</bajadoc>

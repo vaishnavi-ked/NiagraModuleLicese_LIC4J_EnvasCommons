@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bajadoc version="2.0" createdBy="niagara-baja-doclet-1.0.9" createdAt="07-Nov-2025" createdOn="LAPTOP-27QBT9P6">
+<class module="licenseLIC" runtimeProfile="rt" qualifiedName="com.ked.licenseLIC.MyLicenseManager" name="MyLicenseManager" packageName="com.ked.licenseLIC" public="true">
+<description/>
+<extends>
+<type class="com.neopsis.envas.commons.license.NvLicenseManager"/>
+</extends>
+<!-- com.ked.licenseLIC.MyLicenseManager(java.lang.String) -->
+<constructor name="MyLicenseManager" public="true">
+<parameter name="licenseFilePath">
+<type class="java.lang.String"/>
+</parameter>
+<description/>
+</constructor>
+
+<!-- com.ked.licenseLIC.MyLicenseManager.loadLicenses() -->
+<method name="loadLicenses"  protected="true">
+<annotation><type class="java.lang.Override"/>
+</annotation>
+<description/>
+<return>
+<type class="com.neopsis.envas.commons.license.NvLicense" dimension="1"/>
+</return>
+</method>
+
+<!-- com.ked.licenseLIC.MyLicenseManager.reload() -->
+<method name="reload"  protected="true">
+<annotation><type class="java.lang.Override"/>
+</annotation>
+<description/>
+<return>
+<type class="void"/>
+</return>
+</method>
+
+<!-- com.ked.licenseLIC.MyLicenseManager.isFeatureLicensed(java.lang.String, java.lang.String) -->
+<method name="isFeatureLicensed"  public="true">
+<description/>
+<parameter name="vendor">
+<type class="java.lang.String"/>
+</parameter>
+<parameter name="feature">
+<type class="java.lang.String"/>
+</parameter>
+<return>
+<type class="boolean"/>
+</return>
+</method>
+
+</class>
+</bajadoc>

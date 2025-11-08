@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module name="licenseLIC-rtTest" bajaVersion="0" vendor="ked" vendorVersion="1.0" description="Tests for module licenseLIC-rt" preferredSymbol="lic" nre="true" autoload="true" installable="true" buildMillis="%%BUILD_MILLIS%%" buildHost="LAPTOP-27QBT9P6" moduleName="licenseLICTest" runtimeProfile="rt">
+ <dependencies>
+  <dependency name="baja" vendor="Tridium" vendorVersion="4.14"/>
+  <dependency name="bajaux-rt" vendor="Tridium" vendorVersion="4.14"/>
+  <dependency name="box-rt" vendor="Tridium" vendorVersion="4.14"/>
+  <dependency name="bql-rt" vendor="Tridium" vendorVersion="4.14"/>
+  <dependency name="control-rt" vendor="Tridium" vendorVersion="4.14"/>
+  <dependency name="history-rt" vendor="Tridium" vendorVersion="4.14"/>
+  <dependency name="test-wb" vendor="Tridium" vendorVersion="4.14"/>
+  <dependency name="web-rt" vendor="Tridium" vendorVersion="4.14"/>
+  <dependency name="licenseLIC-rt" vendor="ked" vendorVersion="1.0"/>
+ </dependencies>
+ <dirs/>
+ <installation/>
+</module>
